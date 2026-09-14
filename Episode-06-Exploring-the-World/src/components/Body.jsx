@@ -10,18 +10,18 @@ export const Body = () => {
 
   useEffect(() => {
     fetchData();
-  }, []);
+  }, []);  
 
   const fetchData = async () => {
     const data = await fetch(
       "https://www.swiggy.com/dapi/restaurants/list/v5?lat=26.9124&lng=75.7873&page_type=DESKTOP_WEB_LISTING"
     );
     const json = await data.json();
-    console.log(json);
+    // console.log(json);
     const restaurants = json?.data?.cards?.find(
       (card) => card?.card?.card?.gridElements?.infoWithStyle?.restaurants
     )?.card?.card?.gridElements?.infoWithStyle?.restaurants;
-    console.log(restaurants);
+    // console.log(restaurants);
     SetListofRestaurants(restaurants);
     setfilteredRestaurent(restaurants);
   };
