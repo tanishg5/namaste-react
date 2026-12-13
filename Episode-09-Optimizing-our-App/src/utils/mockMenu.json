@@ -1,0 +1,56 @@
+{
+  "statusCode": 0,
+  "data": {
+    "cards": [
+      { "card": { "card": { "text": "Mock Restaurant" } } },
+      { "card": { "card": { "tabs": [] } } },
+      {
+        "card": {
+          "card": {
+            "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+            "info": {
+              "id": "652990",
+              "name": "Burger Point",
+              "city": "Jaipur",
+              "areaName": "Malviya Nagar",
+              "cuisines": ["Burgers", "Fast Food", "Beverages"],
+              "costForTwo": 30000,
+              "costForTwoMessage": "₹300 for two",
+              "avgRating": 4.3,
+              "totalRatingsString": "1K+ ratings",
+              "sla": { "deliveryTime": 30, "slaString": "25-30 mins" }
+            }
+          }
+        }
+      },
+      { "card": { "card": { "gridElements": {} } } },
+      {
+        "groupedCard": {
+          "cardGroupMap": {
+            "REGULAR": {
+              "cards": [
+                { "card": { "card": { "@type": "type.googleapis.com/swiggy.presentation.food.v2.MenuVegFilterAndBadge" } } },
+                {
+                  "card": {
+                    "card": {
+                      "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+                      "title": "Recommended",
+                      "itemCards": [
+                        { "card": { "info": { "id": "101", "name": "Classic Veg Burger", "category": "Burgers", "description": "Crispy veg patty with lettuce and mayo", "price": 9900, "isVeg": 1 } } },
+                        { "card": { "info": { "id": "102", "name": "Chicken Zinger Burger", "category": "Burgers", "description": "Spicy fried chicken fillet with cheese", "price": 17900, "isVeg": 0 } } },
+                        { "card": { "info": { "id": "103", "name": "Paneer Tikka Burger", "category": "Burgers", "description": "Grilled paneer tikka with mint mayo", "price": 14900, "isVeg": 1 } } },
+                        { "card": { "info": { "id": "104", "name": "Peri Peri Fries", "category": "Sides", "description": "Fries tossed in peri peri seasoning", "price": 8900, "isVeg": 1 } } },
+                        { "card": { "info": { "id": "105", "name": "Diet Coke", "category": "Beverages", "description": "300 ml can", "defaultPrice": 6000, "isVeg": 1 } } },
+                        { "card": { "info": { "id": "106", "name": "Chocolate Shake", "category": "Beverages", "description": "Thick chocolate milkshake", "price": 12900, "isVeg": 1 } } }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}
